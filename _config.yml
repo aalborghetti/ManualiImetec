@@ -1,0 +1,7 @@
+# Creato da tools/genera_pagine.py
+# Le versioni Markdown dei manuali e gli strumenti restano visibili su github.com
+# ma non vengono pubblicati su GitHub Pages (il sito usa le pagine HTML).
+exclude:
+  - manuali/
+  - tools/
+  - agente/
